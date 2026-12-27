@@ -1,11 +1,11 @@
 export const App = () => {
   const ideas = [
-    { nick: "cool-idea-nick-1", title: 'Idea1', description: 'Idea1 description...' },
-    { nick: "cool-idea-nick-2", title: 'Idea2', description: 'Idea2 description...' },
-    { nick: "cool-idea-nick-3", title: 'Idea3', description: 'Idea3 description...' },
-    { nick: "cool-idea-nick-4", title: 'Idea4', description: 'Idea4 description...' },
-    { nick: "cool-idea-nick-5", title: 'Idea5', description: 'Idea5 description...' },
-  ];
+    { nick: 'cool-idea-nick-1', title: 'Idea1', description: 'Idea1 description...' },
+    { nick: 'cool-idea-nick-2', title: 'Idea2', description: 'Idea2 description...' },
+    { nick: 'cool-idea-nick-3', title: 'Idea3', description: 'Idea3 description...' },
+    { nick: 'cool-idea-nick-4', title: 'Idea4', description: 'Idea4 description...' },
+    { nick: 'cool-idea-nick-5', title: 'Idea5', description: 'Idea5 description...' },
+  ]
 
   return (
     <div>
